@@ -31,8 +31,8 @@ Update this table whenever a branch is added, offered upstream, merged or droppe
 
 | Branch | From | What it changes | Upstream PR | State |
 |---|---|---|---|---|
-| `native-targets` | `upstream/master` at `ed806e0` | adds `macosArm64`, `macosX64`, `linuxX64` and `mingwX64` to every module | not yet offered | merged into `oddlyclever` |
-| `gradle-9` | `upstream/master` at `ed806e0` | upgrades the Gradle wrapper to 9.8.0; the JVM tests pass unchanged (1,181) | not yet offered | merged into `oddlyclever` |
+| `native-targets` | `upstream/master` at `ed806e0` | adds `macosArm64`, `macosX64`, `linuxX64` and `mingwX64` to every module | [#190](https://github.com/agentclientprotocol/kotlin-sdk/pull/190); upstream's #177 moves the same file to `build-logic` | merged into `oddlyclever` |
+| `gradle-9` | `upstream/master` at `ed806e0` | upgrades the Gradle wrapper to 9.8.0; the JVM tests pass unchanged (1,181) | [#191](https://github.com/agentclientprotocol/kotlin-sdk/pull/191) | merged into `oddlyclever` |
 | `v2-prompt-slot` | `upstream/master` at `eb1cde4` | the v2 agent frees a turn's prompt slot as its idle update goes out, so a client may send its next prompt on reading it; adds a regression test (1,186 JVM tests pass) | [#188](https://github.com/agentclientprotocol/kotlin-sdk/pull/188), for issue [#187](https://github.com/agentclientprotocol/kotlin-sdk/issues/187) | merged into `oddlyclever` |
 
 ## Upstream pull requests we watch
